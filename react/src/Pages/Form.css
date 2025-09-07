@@ -1,0 +1,263 @@
+/* 🌍 Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+h2 {
+  font-size: 2rem;
+  font-weight: 600;
+  text-align: center;
+  color: #0d47a1; /* blue */
+  margin: 20px auto;
+  padding: 8px 16px;
+  border-bottom: 3px solid #bbdefb; /* soft blue underline */
+}
+/* 🎨 Body with gradient background (your colors kept) */
+body {
+  background: linear-gradient(135deg, var(--p1), var(--p2));
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  color: #333;
+  animation: fadeIn 0.8s ease;
+}
+
+/* 📦 Form Box */
+form {
+  max-width: 600px;
+  margin: 40px auto;
+  background: #ffffff;
+  padding: 28px 32px;
+  border-radius: 15px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+form:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.18);
+}
+
+/* 📝 Input, Select & Textarea */
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 12px 15px;
+  margin: 8px 0 16px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background: #f9f9f9;
+  font-size: 15px;
+  transition: all 0.25s ease;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #4277cc; /* ✅ original blue kept */
+  background: #fff;
+  outline: none;
+  box-shadow: 0 0 6px rgba(66, 119, 204, 0.4);
+}
+
+/* ❌ Error Messages */
+.error {
+  color: #d9534f;
+  font-size: 13px;
+  margin-top: -8px;
+  margin-bottom: 14px;
+  text-align: left;
+  font-weight: 500;
+}
+
+/* 🏷 Labels */
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #444;
+  text-align: left;
+}
+
+/* 📑 Fieldsets */
+fieldset {
+  border: 2px solid #4277cc;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 25px;
+  background: #fdfdfd;
+}
+
+legend {
+  font-size: 16px;
+  font-weight: bold;
+  background-color: #4277cc;
+  color: #fff;
+  padding: 5px 12px;
+  border-radius: 8px;
+}
+
+/* 🔘 Buttons */
+button {
+  background: #4277cc;
+  color: #fff;
+  border: none;
+  padding: 12px 25px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+button:hover {
+  background: #305c9b;
+  box-shadow: 0 4px 12px rgba(48, 92, 155, 0.25);
+  transform: translateY(-2px);
+}
+
+/* ⏩ Form navigation */
+.form-navigation {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+  gap: 12px;
+}
+
+.form-navigation button {
+  flex: 1;
+}
+
+/* 📊 Progress Bar */
+.progressbar {
+  display: flex;
+  justify-content: space-between;
+  margin: 20px auto 30px auto;
+  max-width: 600px;
+  position: relative;
+}
+
+.progressbar div {
+  flex: 1;
+  text-align: center;
+  font-weight: 600;
+  color: #aaa;
+  position: relative;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.progressbar div:hover {
+  color: #305c9b;
+}
+
+.progressbar div:before {
+  content: "";
+  position: absolute;
+  top: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 22px;
+  height: 22px;
+  background: #ccc;
+  border-radius: 50%;
+  z-index: 1;
+  transition: background 0.3s, box-shadow 0.3s;
+}
+
+.progressbar div:after {
+  content: "";
+  position: absolute;
+  top: 24px;
+  left: 0;
+  height: 3px;
+  width: 100%;
+  background: #ccc;
+  z-index: 0;
+}
+
+.progressbar div:first-child:after {
+  display: none;
+}
+
+.progressbar .active {
+  color: #4277cc;
+}
+
+.progressbar .active:before {
+  background: #4277cc;
+  box-shadow: 0 0 6px rgba(66, 119, 204, 0.6);
+}
+
+.progressbar .active + div:after {
+  background: #4277cc;
+}
+
+/* 📝 Review Card */
+.review-card {
+  background: #ffffff;
+  padding: 25px 30px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+  text-align: left;
+  transition: transform 0.25s ease;
+}
+
+.review-card:hover {
+  transform: scale(1.02);
+}
+
+.review-card h3 {
+  margin-top: 15px;
+  margin-bottom: 10px;
+  color: #4277cc;
+  font-size: 18px;
+  border-bottom: 2px solid #e6e6e6;
+  padding-bottom: 5px;
+}
+
+.review-card p {
+  margin: 6px 0;
+  font-size: 15px;
+  color: #444;
+}
+
+.review-card b {
+  color: #222;
+}
+
+/* 📱 Responsive */
+@media (max-width: 768px) {
+  form {
+    width: 95%;
+    padding: 22px;
+  }
+  fieldset {
+    padding: 15px;
+  }
+  .progressbar {
+    flex-direction: column;
+    gap: 15px;
+  }
+  .progressbar div:after {
+    display: none;
+  }
+}
+
+/* ✨ Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
